@@ -26,7 +26,7 @@
   Anisotropic spin interaction in 3D.  
 - [Heisenberg-Kitaev Model](INI-Configuration#interacting-models)  
   Exotic phases and spin liquids.  
-- [Quantum Statistical Mechanics](INI-Configuration#interacting-models)  
+- [Quantum Sun Model](INI-Configuration#interacting-models)  
   Investigate thermalization and ergodicity.  
 - [Rosenzweig-Porter Model](INI-Configuration#interacting-models)  
   Explore randomness and chaos.  
