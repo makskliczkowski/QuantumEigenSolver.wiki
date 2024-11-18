@@ -108,16 +108,3 @@ This page provides a comprehensive overview of all the models supported by the s
 This page serves as a reference for configuring and simulating all supported models. For details on parameter configuration, refer to the [INI Configuration](INI-Configuration.md) page.
 
 ---
-
-## Footer: Table of Contents
-
-- [Home](Home.md)
-- [Models](Models.md)
-- [INI Configuration](INI-Configuration.md)
-  - [Functionality Commands](INI-Configuration.md#functionality-commands)
-  - [Interacting Models](INI-Configuration.md#interacting-models)
-  - [Quadratic Models](INI-Configuration.md#quadratic-models)
-- [Symmetry Parameters](Symmetry-Parameters.md)
-- [Lattice Choice](Lattice-Choice.md)
-- [Directory and Weight Loading](Directory-and-Weight-Loading.md)
-- [NQS Parameters](NQS-Parameters.md)
