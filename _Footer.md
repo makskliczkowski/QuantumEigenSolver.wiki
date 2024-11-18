@@ -11,6 +11,18 @@ The plan for the future is to extend the solver via:
 - additional ansatze for the NQS
 - addition of DQMC at finite temperature.
 
+# Table of Contents
+- [Home](Home.md)
+- [Models](Models.md)
+- [INI Configuration](INI-Configuration.md)
+  - [Functionality Commands](INI-Configuration.md#functionality-commands)
+  - [Interacting Models](INI-Configuration.md#interacting-models)
+  - [Quadratic Models](INI-Configuration.md#quadratic-models)
+- [Symmetry Parameters](Symmetry-Parameters.md)
+- [Lattice Choice](Lattice-Choice.md)
+- [Directory and Weight Loading](Directory-and-Weight-Loading.md)
+- [NQS Parameters](NQS-Parameters.md)
+
 Copyright 2024 <br> 
 Maksymilian Kliczkowski <br> 
 PhD candidate <br> 
