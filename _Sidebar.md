@@ -1,72 +1,73 @@
 # Quantum State Simulation Wiki
 
-### Overview
-- [Home](Home)  
+### **Overview**
+- [Home](Home.md)  
   Introduction and general overview of the project.
 
 ---
 
-### Configuration
-- [INI Configuration](INI-Configuration)  
+### **Configuration**
+- [INI Configuration](INI-Configuration.md)  
   Details on the configuration parameters.
 
 ---
 
-### Functionality
-- [Functionality Commands](INI-Configuration#functionality-commands)  
+### **Functionality**
+- [Functionality Commands](INI-Configuration.md#functionality-commands)  
   Overview of main commands and their purposes.
 
 ---
 
-### Models
-#### Interacting Models
-- [Transverse Ising Model](INI-Configuration#interacting-models)  
-  Study quantum magnetism with transverse fields - a toy model for systems on a lattice.
-- [XYZ Model](INI-Configuration#interacting-models)  
-  Anisotropic spin interaction in 3D.  
-- [Heisenberg-Kitaev Model](INI-Configuration#interacting-models)  
-  Exotic phases and spin liquids.  
-- [Quantum Sun Model](INI-Configuration#interacting-models)  
-  Investigate thermalization and ergodicity.  
-- [Rosenzweig-Porter Model](INI-Configuration#interacting-models)  
-  Explore randomness and chaos.  
-- [Ultrametric Model](INI-Configuration#interacting-models)  
-  Study hierarchical structures.  
+### **Models**
 
-#### Quadratic Models
-- [FF Model](INI-Configuration#quadratic-models)  
-  Free fermion baseline studies.  
-- [Aubry-André Model](INI-Configuration#quadratic-models)  
-  Localization phenomena due to aperiodic potentials.  
-- [SYK2 Model](INI-Configuration#quadratic-models)  
-  Chaos and holography connections.  
-- [Anderson Model](INI-Configuration#quadratic-models)  
-  Localization in disordered media.  
-- [Power Law Random Bandwidth Model](INI-Configuration#quadratic-models)  
-  Long-range interactions and critical behavior.  
+#### **Interacting Models**
+- [Transverse Ising Model](Models.md#transverse-ising-model)  
+  Study quantum magnetism with transverse fields - a toy model for systems on a lattice.
+- [XYZ Model](Models.md#xyz-model)  
+  Anisotropic spin interaction in 3D.
+- [Heisenberg-Kitaev Model](Models.md#heisenberg-kitaev-model)  
+  Exotic phases and spin liquids.
+- [Quantum Statistical Mechanics](Models.md#quantum-statistical-mechanics)  
+  Investigate thermalization and ergodicity.
+- [Rosenzweig-Porter Model](Models.md#rosenzweig-porter-model)  
+  Explore randomness and chaos.
+- [Ultrametric Model](Models.md#ultrametric-model)  
+  Study hierarchical structures.
+
+#### **Quadratic Models**
+- [FF Model](Models.md#ff-model)  
+  Free fermion baseline studies.
+- [Aubry-André Model](Models.md#aubry-andre-model)  
+  Localization phenomena due to aperiodic potentials.
+- [SYK2 Model](Models.md#syk2-model)  
+  Chaos and holography connections.
+- [Anderson Model](Models.md#anderson-model)  
+  Localization in disordered media.
+- [Power Law Random Bandwidth Model](Models.md#power-law-random-bandwidth-model)  
+  Long-range interactions and critical behavior.
 
 ---
 
-### Parameters
-- [Model Parameters](INI-Configuration#model-parameters)  
+### **Parameters**
+- [Model Parameters](INI-Configuration.md#model-parameters)  
   Overview of key configuration options.
 
 ---
 
-### Advanced Topics
-- [Symmetry Parameters](INI-Configuration#symmetry-parameters)  
+### **Advanced Topics**
+- [Symmetry Parameters](INI-Configuration.md#symmetry-parameters)  
   Symmetry testing and their role in simulations.  
-- [Lattice Choice](INI-Configuration#lattice-choice)  
-  Selecting and customizing lattice structures.  
+- [Lattice Choice](INI-Configuration.md#lattice-choice)  
+  Selecting and customizing lattice structures.
 
 ---
 
-### Neural Quantum States (NQS)
-- [NQS Parameters](INI-Configuration#nqs-parameters)  
+### **Neural Quantum States (NQS)**
+- [NQS Parameters](INI-Configuration.md#nqs-parameters)  
   Key details for NQS training and evaluation.
 
 ---
 
-### Miscellaneous
-- [Directory and Weight Loading](INI-Configuration#directory-and-weight-loading)  
-  Managing weights and directories.  
+### **Miscellaneous**
+- [Directory and Weight Loading](INI-Configuration.md#directory-and-weight-loading)  
+  Managing weights and directories.
